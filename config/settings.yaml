@@ -1,0 +1,26 @@
+runtime:
+  watch_files:
+    - /var/log/auth.log
+    - /var/log/syslog
+    - /var/log/kern.log
+  poll_interval_seconds: 0.5
+  summary_interval_seconds: 10
+  json_alert_output: output/alerts.jsonl
+  sqlite_path: output/alerts.db
+  max_queue_size: 20000
+
+rules:
+  brute_force_attempts: 5
+  brute_force_window_seconds: 60
+  suspicious_login_new_ip: true
+  sudo_off_hours_start: 20
+  sudo_off_hours_end: 6
+  multi_user_fail_ip_threshold: 3
+  service_restart_threshold: 3
+  service_restart_window_seconds: 120
+
+statistical:
+  baseline_window_minutes: 60
+  spike_multiplier: 2.5
+  rare_user_min_events: 2
+  sliding_window_seconds: 300

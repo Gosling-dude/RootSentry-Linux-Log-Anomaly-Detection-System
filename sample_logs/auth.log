@@ -1,0 +1,8 @@
+Feb 12 09:00:01 host sshd[2345]: Failed password for invalid user admin from 203.0.113.10 port 51322 ssh2
+Feb 12 09:00:10 host sshd[2347]: Failed password for invalid user root from 203.0.113.10 port 51323 ssh2
+Feb 12 09:00:18 host sshd[2352]: Failed password for user1 from 203.0.113.10 port 51324 ssh2
+Feb 12 09:00:25 host sshd[2355]: Failed password for invalid user test from 203.0.113.10 port 51325 ssh2
+Feb 12 09:00:35 host sshd[2361]: Failed password for invalid user oracle from 203.0.113.10 port 51326 ssh2
+Feb 12 09:01:01 host sshd[2371]: Accepted password for alice from 198.51.100.8 port 51400 ssh2
+Feb 12 09:10:01 host sshd[2451]: Accepted password for alice from 198.51.100.19 port 52100 ssh2
+Feb 12 22:15:42 host sudo: pam_unix(sudo:session): session opened for user root by USER=bob
